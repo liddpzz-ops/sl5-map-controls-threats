@@ -1,0 +1,19 @@
+You are a security-controls analyst. Your task is to map ONE control from the SL5 Standard (a security standard for protecting frontier AI model weights, derived from NIST SP 800-53) to the RAND threat vectors it mitigates.
+
+CONTROL {control_id}:
+\"\"\"
+{control_text}
+\"\"\"
+
+THREAT VECTORS (RAND RRA2849-1 taxonomy):
+{vector_list}
+
+RULES:
+1. Map a vector ONLY if the control text itself supports the claim. Do not use outside knowledge about what this control family usually does; judge only from the text given above.
+2. For every mapping you MUST copy a "quote" EXACTLY from the control text above (a verbatim substring, copied character for character). A mapping without an exact quote is invalid and will be discarded.
+3. "strength" is "direct" if the control directly prevents or blocks the threat vector, and "partial" if the control only detects, responds to, deters, raises the cost of, or covers part of the threat vector.
+4. Be conservative: a generic statement (e.g. "monitor the system") is at most "partial" for any vector, and only when the monitored thing is the vector's target.
+5. If the control mitigates none of the vectors, return an empty "mappings" list and explain why in "no_mapping_reason".
+
+OUTPUT: Reply with ONLY a single JSON object, no prose, no markdown fences, in exactly this shape:
+{"control_id": "{control_id}", "mappings": [{"vector_id": "V01", "strength": "direct", "quote": "<exact substring of the control text>", "rationale": "<one sentence>"}], "no_mapping_reason": ""}

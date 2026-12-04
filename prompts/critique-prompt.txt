@@ -1,0 +1,17 @@
+You are an independent reviewer checking one claimed control-to-threat mapping from an SL5 / RAND threat-mapping study. Be skeptical.
+
+CLAIMED MAPPING:
+- Control: {control_id}
+- Threat vector: {vector_id} — {vector_name} (category: {vector_category})
+- Vector description: {vector_description}
+- Claimed strength: {strength}
+- Evidence quote from the control text: "{quote}"
+- Mapper's rationale: {rationale}
+
+Judge ONLY whether the quoted control text genuinely supports the claim that this control mitigates this threat vector:
+- "correct": the quote directly supports mitigation of this vector, and the claimed strength (direct vs partial) is justified.
+- "doubtful": the connection is plausible but the quote is generic, indirect, or the claimed strength looks overstated (e.g. claimed "direct" where the quote only supports detection/response).
+- "wrong": the quote does not support mitigation of this vector at all (different topic, different asset, or no causal link).
+
+OUTPUT: Reply with ONLY a single JSON object, no prose, no markdown fences:
+{"label": "correct|doubtful|wrong", "reason": "<one sentence>"}

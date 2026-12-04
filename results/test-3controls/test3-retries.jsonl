@@ -1,0 +1,7 @@
+{"ts": "2026-12-04T03:12:49+0000", "kind": "critique", "control_id": "AC-3(2)/V34", "attempt": 1, "error": "IncompleteRead(0 bytes read)"}
+{"ts": "2026-12-04T03:14:50+0000", "kind": "critique", "control_id": "AC-3(2)/V35", "attempt": 1, "error": "Remote end closed connection without response"}
+{"ts": "2026-12-04T03:15:43+0000", "kind": "critique", "control_id": "AC-3(2)/V35", "attempt": 2, "error": "Remote end closed connection without response"}
+{"ts": "2026-12-04T03:16:55+0000", "kind": "critique", "control_id": "AC-3(2)/V36", "attempt": 1, "error": "IncompleteRead(0 bytes read)"}
+{"ts": "2026-12-04T03:17:22+0000", "kind": "critique", "control_id": "AC-3(2)/V36", "attempt": 2, "error": "Remote end closed connection without response"}
+{"ts": "2026-12-04T03:18:15+0000", "kind": "critique", "control_id": "AC-3(2)/V38", "attempt": 1, "error": "IncompleteRead(0 bytes read)"}
+{"ts": "2026-12-04T03:20:42+0000", "kind": "critique", "control_id": "SR-13/V17", "attempt": 1, "error": "IncompleteRead(0 bytes read)"}

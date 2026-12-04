@@ -1,0 +1,841 @@
+[
+ {
+  "control_id": "AC-2",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "AC-2(13)",
+  "mappings": [
+   {
+    "vector_id": "V35",
+    "strength": "partial",
+    "quote": "NIST Discussion: Users who pose a significant security and/or privacy risk include individuals for whom reliable evidence indicates either the intention to use authorized access to systems to cause harm or through whom adversaries will cause harm.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.206",
+    "score": 0.2061
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "AC-3",
+  "mappings": [
+   {
+    "vector_id": "V38",
+    "strength": "partial",
+    "quote": "In addition to enforcing authorized access at the system level and recognizing that systems can host many applications and services in support of mission and business functions, access enforcement mechanisms can also be employed at the application and service level to provide increased information security and privacy.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.151",
+    "score": 0.1511
+   },
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "In contrast to logical access controls that are implemented within the system, physical access controls are addressed by the controls in the Physical and Environmental Protection (PE) family.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.145",
+    "score": 0.1451
+   },
+   {
+    "vector_id": "V28",
+    "strength": "partial",
+    "quote": "In contrast to logical access controls that are implemented within the system, physical access controls are addressed by the controls in the Physical and Environmental Protection (PE) family.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.131",
+    "score": 0.1315
+   },
+   {
+    "vector_id": "V24",
+    "strength": "partial",
+    "quote": "In contrast to logical access controls that are implemented within the system, physical access controls are addressed by the controls in the Physical and Environmental Protection (PE) family.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.127",
+    "score": 0.1275
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "In addition to enforcing authorized access at the system level and recognizing that systems can host many applications and services in support of mission and business functions, access enforcement mechanisms can also be employed at the application and service level to provide increased information security and privacy.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.127",
+    "score": 0.1272
+   },
+   {
+    "vector_id": "V29",
+    "strength": "partial",
+    "quote": "In contrast to logical access controls that are implemented within the system, physical access controls are addressed by the controls in the Physical and Environmental Protection (PE) family.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.124",
+    "score": 0.1238
+   },
+   {
+    "vector_id": "V26",
+    "strength": "partial",
+    "quote": "NIST Discussion: Access control policies control access between active entities or subjects (i.e., users or processes acting on behalf of users) and passive entities or objects (i.e., devices, files, records, domains) in organizational systems.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.123",
+    "score": 0.123
+   },
+   {
+    "vector_id": "V11",
+    "strength": "partial",
+    "quote": "In addition to enforcing authorized access at the system level and recognizing that systems can host many applications and services in support of mission and business functions, access enforcement mechanisms can also be employed at the application and service level to provide increased information security and privacy.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.101",
+    "score": 0.1007
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "AC-3(2)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "AC-4",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "AC-4(9)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "AC-4(15)",
+  "mappings": [
+   {
+    "vector_id": "V18",
+    "strength": "partial",
+    "quote": "Detection applies to all data that could be consumed as input by AI models: training datasets, evaluation data, prompts, code, configuration files, images, audio, video, and structured data.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.111",
+    "score": 0.1107
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "CM-7",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "CM-7(5)",
+  "mappings": [
+   {
+    "vector_id": "V11",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: Weight Enclaves employ deny-all, permit-by-exception policies ensuring only vetted code executes with direct access to covered models.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.135",
+    "score": 0.1345
+   },
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "The broader SL5 Network (outside Weight Enclaves) supports rapid prototyping and experimentation by enabling the execution of code that has not passed the full human review process.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.124",
+    "score": 0.1241
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "IA-3",
+  "mappings": [
+   {
+    "vector_id": "V15",
+    "strength": "partial",
+    "quote": "Systems use shared known information (e.g., Media Access Control [MAC], Transmission Control Protocol/Internet Protocol [TCP/IP] addresses) for device identification or organizational authentication solutions (e.g., Institute of Electrical and Electronics Engineers (IEEE) 802.1x and Extensible Authentication Protocol [EAP], RADIUS server with EAP-Transport Layer Security [TLS] authentication, Kerberos) to identify and authenticate devices on local and wide area networks.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.158",
+    "score": 0.1575
+   },
+   {
+    "vector_id": "V26",
+    "strength": "partial",
+    "quote": "Systems use shared known information (e.g., Media Access Control [MAC], Transmission Control Protocol/Internet Protocol [TCP/IP] addresses) for device identification or organizational authentication solutions (e.g., Institute of Electrical and Electronics Engineers (IEEE) 802.1x and Extensible Authentication Protocol [EAP], RADIUS server with EAP-Transport Layer Security [TLS] authentication, Kerberos) to identify and authenticate devices on local and wide area networks.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.126",
+    "score": 0.1258
+   },
+   {
+    "vector_id": "V23",
+    "strength": "partial",
+    "quote": "Systems use shared known information (e.g., Media Access Control [MAC], Transmission Control Protocol/Internet Protocol [TCP/IP] addresses) for device identification or organizational authentication solutions (e.g., Institute of Electrical and Electronics Engineers (IEEE) 802.1x and Extensible Authentication Protocol [EAP], RADIUS server with EAP-Transport Layer Security [TLS] authentication, Kerberos) to identify and authenticate devices on local and wide area networks.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.122",
+    "score": 0.1221
+   },
+   {
+    "vector_id": "V28",
+    "strength": "partial",
+    "quote": "Systems use shared known information (e.g., Media Access Control [MAC], Transmission Control Protocol/Internet Protocol [TCP/IP] addresses) for device identification or organizational authentication solutions (e.g., Institute of Electrical and Electronics Engineers (IEEE) 802.1x and Extensible Authentication Protocol [EAP], RADIUS server with EAP-Transport Layer Security [TLS] authentication, Kerberos) to identify and authenticate devices on local and wide area networks.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.110",
+    "score": 0.1099
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "Systems use shared known information (e.g., Media Access Control [MAC], Transmission Control Protocol/Internet Protocol [TCP/IP] addresses) for device identification or organizational authentication solutions (e.g., Institute of Electrical and Electronics Engineers (IEEE) 802.1x and Extensible Authentication Protocol [EAP], RADIUS server with EAP-Transport Layer Security [TLS] authentication, Kerberos) to identify and authenticate devices on local and wide area networks.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.102",
+    "score": 0.1023
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "IR-4",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "PE-2",
+  "mappings": [
+   {
+    "vector_id": "V07",
+    "strength": "direct",
+    "quote": "Issue authorization credentials for facility access;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.255",
+    "score": 0.2549
+   },
+   {
+    "vector_id": "V08",
+    "strength": "direct",
+    "quote": "Issue authorization credentials for facility access;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.234",
+    "score": 0.2344
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "Issue authorization credentials for facility access;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.159",
+    "score": 0.1586
+   },
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "Physical access authorizations may not be necessary to access certain areas within facilities that are designated as publicly accessible.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.138",
+    "score": 0.1377
+   },
+   {
+    "vector_id": "V29",
+    "strength": "partial",
+    "quote": "Physical access authorizations may not be necessary to access certain areas within facilities that are designated as publicly accessible.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.135",
+    "score": 0.1346
+   },
+   {
+    "vector_id": "V30",
+    "strength": "partial",
+    "quote": "Develop, approve, and maintain a list of individuals with authorized access to the facility where the system resides;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.131",
+    "score": 0.1313
+   },
+   {
+    "vector_id": "V24",
+    "strength": "partial",
+    "quote": "Physical access authorizations may not be necessary to access certain areas within facilities that are designated as publicly accessible.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.122",
+    "score": 0.122
+   },
+   {
+    "vector_id": "V28",
+    "strength": "partial",
+    "quote": "Physical Access Authorizations",
+    "rationale": "keyword baseline: TF-IDF cosine 0.121",
+    "score": 0.1206
+   },
+   {
+    "vector_id": "V26",
+    "strength": "partial",
+    "quote": "Physical access authorizations may not be necessary to access certain areas within facilities that are designated as publicly accessible.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.100",
+    "score": 0.1002
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PE-2(3)",
+  "mappings": [
+   {
+    "vector_id": "V33",
+    "strength": "partial",
+    "quote": "Anyone without both conditions, including vendors, requires continuous escort by an authorized person who meets them, with all activities logged.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.133",
+    "score": 0.1333
+   },
+   {
+    "vector_id": "V11",
+    "strength": "partial",
+    "quote": "NIST Control Text: Restrict unescorted access to the facility where the system resides to personnel with [Selection (one or more): security clearances for all information contained within the system;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.130",
+    "score": 0.1296
+   },
+   {
+    "vector_id": "V29",
+    "strength": "partial",
+    "quote": "NIST Control Text: Restrict unescorted access to the facility where the system resides to personnel with [Selection (one or more): security clearances for all information contained within the system;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.126",
+    "score": 0.1264
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: Unescorted Red Zone access requires both formal physical-access authorization and vetting in proportion to what the person can reach (PS-3).",
+    "rationale": "keyword baseline: TF-IDF cosine 0.111",
+    "score": 0.111
+   },
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "NIST Discussion: Individuals without required security clearances, access approvals, or need to know are escorted by individuals with appropriate physical access authorizations to ensure that information is not exposed or otherwise compromised.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.103",
+    "score": 0.1028
+   },
+   {
+    "vector_id": "V38",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: Unescorted Red Zone access requires both formal physical-access authorization and vetting in proportion to what the person can reach (PS-3).",
+    "rationale": "keyword baseline: TF-IDF cosine 0.101",
+    "score": 0.1006
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PE-3",
+  "mappings": [
+   {
+    "vector_id": "V28",
+    "strength": "direct",
+    "quote": "Secure keys, combinations, and other physical access devices;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.220",
+    "score": 0.2201
+   },
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "Physical access devices include keys, locks, combinations, biometric readers, and card readers.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.218",
+    "score": 0.2178
+   },
+   {
+    "vector_id": "V24",
+    "strength": "partial",
+    "quote": "Secure keys, combinations, and other physical access devices;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.191",
+    "score": 0.1911
+   },
+   {
+    "vector_id": "V29",
+    "strength": "partial",
+    "quote": "Physical access points can include facility access points, interior access points to systems that require supplemental access controls, or both.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.178",
+    "score": 0.1782
+   },
+   {
+    "vector_id": "V26",
+    "strength": "partial",
+    "quote": "Secure keys, combinations, and other physical access devices;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.167",
+    "score": 0.1673
+   },
+   {
+    "vector_id": "V30",
+    "strength": "partial",
+    "quote": "Control access to areas within the facility designated as publicly accessible by implementing the following controls: [Assignment: organization-defined physical access controls];",
+    "rationale": "keyword baseline: TF-IDF cosine 0.157",
+    "score": 0.1572
+   },
+   {
+    "vector_id": "V25",
+    "strength": "partial",
+    "quote": "Secure keys, combinations, and other physical access devices;",
+    "rationale": "keyword baseline: TF-IDF cosine 0.129",
+    "score": 0.1288
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "Physical access controls for publicly accessible areas may include physical access control logs/records, guards, or physical access devices and barriers to prevent movement from publicly accessible areas to non-public areas.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.118",
+    "score": 0.1183
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PE-3(8)",
+  "mappings": [
+   {
+    "vector_id": "V26",
+    "strength": "partial",
+    "quote": "NIST Discussion: An access control vestibule is part of a physical access control system that typically provides a space between two sets of interlocking doors.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.112",
+    "score": 0.1121
+   },
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: All Red Zone entry points use access control vestibules (mantraps) with interlocking doors, multi-factor authentication, and anti-tailgating sensors.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.105",
+    "score": 0.1046
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PE-19",
+  "mappings": [
+   {
+    "vector_id": "V22",
+    "strength": "direct",
+    "quote": "NIST Discussion: Information leakage is the intentional or unintentional release of data or information to an untrusted environment from electromagnetic signals emanations.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.246",
+    "score": 0.2456
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PE-19(1)",
+  "mappings": [
+   {
+    "vector_id": "V22",
+    "strength": "direct",
+    "quote": "In addition, this standard requires that Red Zone shielding and power conditioning resist adversary-controlled active signals, including inbound signal injection used to influence system behavior, and that emissions policies define the permitted energy flows across each Red Zone boundary in both directions.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.290",
+    "score": 0.29
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "PM-12",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "PS-2",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "PS-3",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "PS-6",
+  "mappings": [
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: Access agreements get stricter as a position's access grows, within what the law allows.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.113",
+    "score": 0.1132
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "RA-3",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SA-4",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SA-11",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SA-17",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SA-20",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SA-21",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-7",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-7(10)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-7(21)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-8",
+  "mappings": [
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "Protecting the confidentiality and integrity of information can be accomplished by physical or logical means.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.103",
+    "score": 0.103
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-8(1)",
+  "mappings": [
+   {
+    "vector_id": "V09",
+    "strength": "partial",
+    "quote": "end-to-end encryption (where data arrives encrypted from origin and is re-encrypted before host-accessible export) protects data from host access at trust boundary crossings.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.149",
+    "score": 0.1491
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-8(5)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-12",
+  "mappings": [
+   {
+    "vector_id": "V12",
+    "strength": "partial",
+    "quote": "Organizations define key management requirements in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines and specify appropriate options, parameters, and levels.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.104",
+    "score": 0.1036
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-13",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-15",
+  "mappings": [
+   {
+    "vector_id": "V25",
+    "strength": "partial",
+    "quote": "Collaborative Computing Devices and Applications",
+    "rationale": "keyword baseline: TF-IDF cosine 0.112",
+    "score": 0.1123
+   },
+   {
+    "vector_id": "V23",
+    "strength": "partial",
+    "quote": "NIST Discussion: Collaborative computing devices and applications include remote meeting devices and applications, networked white boards, cameras, and microphones.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.105",
+    "score": 0.1049
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-15(3)",
+  "mappings": [
+   {
+    "vector_id": "V23",
+    "strength": "partial",
+    "quote": "NIST Discussion: Failing to disable or remove collaborative computing devices and applications from systems or system components can result in compromises of information, including eavesdropping on conversations.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.137",
+    "score": 0.1372
+   },
+   {
+    "vector_id": "V25",
+    "strength": "partial",
+    "quote": "NIST Control Text: Disable or remove collaborative computing devices and applications from [Assignment: organization-defined systems or system components] in [Assignment: organization-defined secure work areas].",
+    "rationale": "keyword baseline: TF-IDF cosine 0.102",
+    "score": 0.1018
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-28",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-28(3)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-29",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SC-32",
+  "mappings": [
+   {
+    "vector_id": "V27",
+    "strength": "partial",
+    "quote": "Separation is enforced through network segmentation, access controls, and physical isolation.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.122",
+    "score": 0.1217
+   },
+   {
+    "vector_id": "V28",
+    "strength": "partial",
+    "quote": "Physical separation options include physically distinct components in separate racks in the same room, critical components in separate rooms, and geographical separation of critical components.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.117",
+    "score": 0.1174
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SC-49",
+  "mappings": [
+   {
+    "vector_id": "V13",
+    "strength": "partial",
+    "quote": "NIST Discussion: System owners may require additional strength of mechanism and robustness to ensure domain separation and policy enforcement for specific types of threats and environments of operation.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.113",
+    "score": 0.1126
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SI-3",
+  "mappings": [
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "Malicious code insertions occur through the exploitation of system vulnerabilities.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.168",
+    "score": 0.1682
+   },
+   {
+    "vector_id": "V11",
+    "strength": "partial",
+    "quote": "In addition to the above technologies, pervasive configuration management, comprehensive software integrity controls, and anti-exploitation software may be effective in preventing the execution of unauthorized code.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.150",
+    "score": 0.1495
+   },
+   {
+    "vector_id": "V32",
+    "strength": "partial",
+    "quote": "Malicious code can be inserted into systems in a variety of ways, including by electronic mail, the world-wide web, and portable storage devices.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.134",
+    "score": 0.1344
+   },
+   {
+    "vector_id": "V03",
+    "strength": "partial",
+    "quote": "Nonsignature-based detection mechanisms include artificial intelligence techniques that use heuristics to detect, analyze, and describe the characteristics or behavior of malicious code and to provide controls against such code for which signatures do not yet exist or for which existing signatures may not be effective.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.110",
+    "score": 0.11
+   },
+   {
+    "vector_id": "V18",
+    "strength": "partial",
+    "quote": "SL5 Supplemental Guidance: Adversarial content in AI model inputs (poisoned training data, jailbreak attempts, adversarial examples) is treated as malicious code.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.110",
+    "score": 0.1097
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SI-3(10)",
+  "mappings": [
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "Analysis results feed continuous improvement: updating detection systems, refining thresholds, and identifying detection vulnerabilities.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.111",
+    "score": 0.1111
+   },
+   {
+    "vector_id": "V18",
+    "strength": "partial",
+    "quote": "Employ the following tools and techniques to analyze the characteristics and behavior of malicious code: [Assignment: organization-defined tools and techniques];",
+    "rationale": "keyword baseline: TF-IDF cosine 0.105",
+    "score": 0.1052
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SI-4",
+  "mappings": [
+   {
+    "vector_id": "V31",
+    "strength": "partial",
+    "quote": "Depending on the security architecture, the distribution and configuration of monitoring devices may impact throughput at key internal and external boundaries as well as at other locations across a network due to the introduction of network throughput latency.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.116",
+    "score": 0.1161
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SI-7",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SI-7(9)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SI-7(10)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SI-7(15)",
+  "mappings": [
+   {
+    "vector_id": "V11",
+    "strength": "partial",
+    "quote": "NIST Discussion: Cryptographic authentication includes verifying that software or firmware components have been digitally signed using certificates recognized and approved by organizations.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.117",
+    "score": 0.1175
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-3",
+  "mappings": [
+   {
+    "vector_id": "V17",
+    "strength": "direct",
+    "quote": "Weaknesses or deficiencies in supply chain elements or processes represent potential vulnerabilities that can be exploited by adversaries to cause harm to the organization and affect its ability to carry out its core missions or business functions.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.368",
+    "score": 0.3679
+   },
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "Weaknesses or deficiencies in supply chain elements or processes represent potential vulnerabilities that can be exploited by adversaries to cause harm to the organization and affect its ability to carry out its core missions or business functions.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.169",
+    "score": 0.1692
+   },
+   {
+    "vector_id": "V32",
+    "strength": "partial",
+    "quote": "NIST Discussion: Supply chain elements include organizations, entities, or tools employed for the research and development, design, manufacturing, acquisition, delivery, integration, operations and maintenance, and disposal of systems and system components.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.124",
+    "score": 0.1243
+   },
+   {
+    "vector_id": "V31",
+    "strength": "partial",
+    "quote": "NIST Discussion: Supply chain elements include organizations, entities, or tools employed for the research and development, design, manufacturing, acquisition, delivery, integration, operations and maintenance, and disposal of systems and system components.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.102",
+    "score": 0.1022
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-3(1)",
+  "mappings": [
+   {
+    "vector_id": "V17",
+    "strength": "partial",
+    "quote": "NIST Discussion: Diversifying the supply of systems, system components, and services can reduce the probability that adversaries will successfully identify and target the supply chain and can reduce the impact of a supply chain event or compromise.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.198",
+    "score": 0.1983
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-3(3)",
+  "mappings": [
+   {
+    "vector_id": "V17",
+    "strength": "partial",
+    "quote": "NIST Discussion: To manage supply chain risk effectively and holistically, it is important that organizations ensure that supply chain risk management controls are included at all tiers in the supply chain.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.156",
+    "score": 0.1564
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-5",
+  "mappings": [
+   {
+    "vector_id": "V17",
+    "strength": "partial",
+    "quote": "The results from a supply chain risk assessment can guide and inform the strategies, tools, and methods that are most applicable to the situation.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.120",
+    "score": 0.1203
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-5(2)",
+  "mappings": [
+   {
+    "vector_id": "V17",
+    "strength": "partial",
+    "quote": "The evidence generated during the organizational or independent assessments of supply chain elements may be used to improve supply chain processes and inform the supply chain risk management process.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.162",
+    "score": 0.1621
+   },
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "NIST Discussion: Organizational personnel or independent, external entities conduct assessments of systems, components, products, tools, and services to uncover evidence of tampering, unintentional and intentional vulnerabilities, or evidence of non-compliance with supply chain controls.",
+    "rationale": "keyword baseline: TF-IDF cosine 0.100",
+    "score": 0.1004
+   }
+  ],
+  "no_mapping_reason": ""
+ },
+ {
+  "control_id": "SR-6",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SR-9",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SR-9(1)",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SR-10",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SR-11",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ },
+ {
+  "control_id": "SR-13",
+  "mappings": [],
+  "no_mapping_reason": "no vector reached the keyword threshold 0.1"
+ }
+]

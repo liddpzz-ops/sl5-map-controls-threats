@@ -1,0 +1,117 @@
+[
+ {
+  "control_id": "AC-3(2)",
+  "mappings": [
+   {
+    "vector_id": "V12",
+    "strength": "direct",
+    "quote": "Technical enforcement through cryptographic split-knowledge mechanisms or multi-party authorization workflows.",
+    "rationale": "The control mandates technical enforcement via cryptographic split-knowledge mechanisms for operations involving cryptographic keys, directly preventing a single actor from accessing secret key material that could undermine protocols.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote describes generic split-knowledge or multi-party authorization mechanisms but does not specifically address access to cryptographic secret material or protocol-undermining keys, so the claimed direct mitigation is overstated."
+   },
+   {
+    "vector_id": "V34",
+    "strength": "direct",
+    "quote": "Dual authorization, also known as two-person control, reduces risk related to insider threats.",
+    "rationale": "The control explicitly states that dual authorization reduces insider threat risk, directly mitigating bribery or cooperation by requiring a second authorized individual to approve privileged actions.",
+    "critique_label": "correct",
+    "critique_reason": "The quoted control text explicitly states that dual authorization reduces insider threat risk, and bribery/cooperation by insiders is a form of insider threat that two-person control directly mitigates by requiring a second authorized approver."
+   },
+   {
+    "vector_id": "V35",
+    "strength": "direct",
+    "quote": "Dual authorization, also known as two-person control, reduces risk related to insider threats.",
+    "rationale": "The control explicitly states that dual authorization reduces insider threat risk, directly mitigating extortion by requiring a second authorized individual to approve privileged actions.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only generically states that dual authorization reduces insider threat risk and does not directly address extortion or coercion, so the claimed direct strength is overstated."
+   },
+   {
+    "vector_id": "V36",
+    "strength": "direct",
+    "quote": "Dual authorization, also known as two-person control, reduces risk related to insider threats.",
+    "rationale": "The control explicitly states that dual authorization reduces insider threat risk, directly mitigating candidate placement by requiring a second authorized individual to approve privileged actions.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote generically addresses insider threats via two-person control, but it does not directly mitigate the candidate-placement process of recruiting and positioning an insider, so the claimed direct strength is overstated."
+   },
+   {
+    "vector_id": "V38",
+    "strength": "direct",
+    "quote": "Dual authorization reduces single-actor compromise risk, which is particularly important given the limitations of private-sector vetting against sophisticated adversaries.",
+    "rationale": "The control states that dual authorization reduces single-actor compromise risk, directly mitigating organizationally approved access by preventing a single executive from unilaterally authorizing sensitive operations.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote supports reducing single-actor compromise risk, but V38 involves organizationally approved access with cooperation from some or all executives, so the claimed direct mitigation is overstated and only partially relevant."
+   }
+  ],
+  "no_mapping_reason": "",
+  "raw_response": "{\"control_id\": \"AC-3(2)\", \"mappings\": [{\"vector_id\": \"V12\", \"strength\": \"direct\", \"quote\": \"Technical enforcement through cryptographic split-knowledge mechanisms or multi-party authorization workflows.\", \"rationale\": \"The control mandates technical enforcement via cryptographic split-knowledge mechanisms for operations involving cryptographic keys, directly preventing a single actor from accessing secret key material that could undermine protocols.\"}, {\"vector_id\": \"V34\", \"strength\": \"direct\", \"quote\": \"Dual authorization, also known as two-person control, reduces risk related to insider threats.\", \"rationale\": \"The control explicitly states that dual authorization reduces insider threat risk, directly mitigating bribery or cooperation by requiring a second authorized individual to approve privileged actions.\"}, {\"vector_id\": \"V35\", \"strength\": \"direct\", \"quote\": \"Dual authorization, also known as two-person control, reduces risk related to insider threats.\", \"rationale\": \"The control explicitly states that dual authorization reduces insider threat risk, directly mitigating extortion by requiring a second authorized individual to approve privileged actions.\"}, {\"vector_id\": \"V36\", \"strength\": \"direct\", \"quote\": \"Dual authorization, also known as two-person control, reduces risk related to insider threats.\", \"rationale\": \"The control explicitly states that dual authorization reduces insider threat risk, directly mitigating candidate placement by requiring a second authorized individual to approve privileged actions.\"}, {\"vector_id\": \"V38\", \"strength\": \"direct\", \"quote\": \"Dual authorization reduces single-actor compromise risk, which is particularly important given the limitations of private-sector vetting against sophisticated adversaries.\", \"rationale\": \"The control states that dual authorization reduces single-actor compromise risk, directly mitigating organizationally approved access by preventing a single executive from unilaterally authorizing sensitive operations.\"}], \"no_mapping_reason\": \"\"}",
+  "parse_rejections": [],
+  "attempts": 1
+ },
+ {
+  "control_id": "SR-13",
+  "mappings": [
+   {
+    "vector_id": "V31",
+    "strength": "partial",
+    "quote": "description of the supplied products and/or services",
+    "rationale": "The inventory documents the specific products and services each supplier provides, enabling visibility into hardware, software, and infrastructure components that could be compromised in the supply chain.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only requires a generic description of supplied products/services, which supports supplier visibility but does not directly establish mitigation of the broad supply-chain threat vector; the partial strength is plausible but the link is indirect."
+   },
+   {
+    "vector_id": "V32",
+    "strength": "partial",
+    "quote": "program, project, and/or system that uses the supplier's products and/or services",
+    "rationale": "Mapping suppliers to the systems that incorporate their code or infrastructure allows the organization to track third-party components integrated into its codebase.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only generically ties suppliers' products/services to using programs/systems and does not directly address tracking or mitigating third-party code and infrastructure incorporated into the codebase, so the partial mitigation claim is plausible but indirect and overstated."
+   },
+   {
+    "vector_id": "V33",
+    "strength": "partial",
+    "quote": "assigned criticality level that aligns to the criticality of the program, project, and/or system",
+    "rationale": "Criticality ratings tied to specific programs and systems highlight vendors with access to sensitive data or high-value assets, facilitating targeted risk assessments.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only addresses assigning criticality levels to programs/projects/systems and does not mention vendors, vendor access, or mitigating vendor compromise, so the link to V33 is indirect and generic."
+   },
+   {
+    "vector_id": "V16",
+    "strength": "partial",
+    "quote": "tier one suppliers that may present a cybersecurity risk in the supply chain",
+    "rationale": "Identifying suppliers that pose cybersecurity risk includes providers of ML stack components, allowing the organization to monitor for vulnerabilities in those elements.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only generically references tier-one suppliers posing cybersecurity risk and does not specifically address discovering or mitigating vulnerabilities in the ML software/hardware stack, so the partial mitigation claim is indirect and overstated."
+   },
+   {
+    "vector_id": "V17",
+    "strength": "partial",
+    "quote": "assigned criticality level that aligns to the criticality of the program, project, and/or system",
+    "rationale": "A criticality-based inventory of ML supply chain suppliers raises the cost of intentional compromise by focusing scrutiny on high-risk vendors.",
+    "critique_label": "doubtful",
+    "critique_reason": "The quote only states that a criticality level is assigned to align with program/project/system criticality, without directly mentioning ML supply chain suppliers, compromise mitigation, or vendor scrutiny, so the link is plausible but generic and indirect."
+   }
+  ],
+  "no_mapping_reason": "",
+  "raw_response": "{\n  \"control_id\": \"SR-13\",\n  \"mappings\": [\n    {\n      \"vector_id\": \"V31\",\n      \"strength\": \"partial\",\n      \"quote\": \"description of the supplied products and/or services\",\n      \"rationale\": \"The inventory documents the specific products and services each supplier provides, enabling visibility into hardware, software, and infrastructure components that could be compromised in the supply chain.\"\n    },\n    {\n      \"vector_id\": \"V32\",\n      \"strength\": \"partial\",\n      \"quote\": \"program, project, and/or system that uses the supplier's products and/or services\",\n      \"rationale\": \"Mapping suppliers to the systems that incorporate their code or infrastructure allows the organization to track third-party components integrated into its codebase.\"\n    },\n    {\n      \"vector_id\": \"V33\",\n      \"strength\": \"partial\",\n      \"quote\": \"assigned criticality level that aligns to the criticality of the program, project, and/or system\",\n      \"rationale\": \"Criticality ratings tied to specific programs and systems highlight vendors with access to sensitive data or high-value assets, facilitating targeted risk assessments.\"\n    },\n    {\n      \"vector_id\": \"V16\",\n      \"strength\": \"partial\",\n      \"quote\": \"tier one suppliers that may present a cybersecurity risk in the supply chain\",\n      \"rationale\": \"Identifying suppliers that pose cybersecurity risk includes providers of ML stack components, allowing the organization to monitor for vulnerabilities in those elements.\"\n    },\n    {\n      \"vector_id\": \"V17\",\n      \"strength\": \"partial\",\n      \"quote\": \"assigned criticality level that aligns to the criticality of the program, project, and/or system\",\n      \"rationale\": \"A criticality-based inventory of ML supply chain suppliers raises the cost of intentional compromise by focusing scrutiny on high-risk vendors.\"\n    }\n  ],\n  \"no_mapping_reason\": \"\"\n}",
+  "parse_rejections": [],
+  "attempts": 1
+ },
+ {
+  "control_id": "PE-19(1)",
+  "mappings": [
+   {
+    "vector_id": "V22",
+    "strength": "direct",
+    "quote": "Red Zones implement TEMPEST emanations countermeasures informed by TEMPEST/1-92: RF shielding and dedicated power conditioning that prevent electromagnetic signal egress and power-line analysis",
+    "rationale": "The control explicitly mandates TEMPEST countermeasures including RF shielding and power conditioning to block electromagnetic and power-line emanations that enable side-channel attacks.",
+    "critique_label": "correct",
+    "critique_reason": "The quoted control text explicitly mandates TEMPEST RF shielding and power conditioning to prevent electromagnetic and power-line emanations, directly mitigating the described side-channel threat vector."
+   }
+  ],
+  "no_mapping_reason": "",
+  "raw_response": "{\"control_id\": \"PE-19(1)\", \"mappings\": [{\"vector_id\": \"V22\", \"strength\": \"direct\", \"quote\": \"Red Zones implement TEMPEST emanations countermeasures informed by TEMPEST/1-92: RF shielding and dedicated power conditioning that prevent electromagnetic signal egress and power-line analysis\", \"rationale\": \"The control explicitly mandates TEMPEST countermeasures including RF shielding and power conditioning to block electromagnetic and power-line emanations that enable side-channel attacks.\"}], \"no_mapping_reason\": \"\"}",
+  "parse_rejections": [],
+  "attempts": 1
+ }
+]

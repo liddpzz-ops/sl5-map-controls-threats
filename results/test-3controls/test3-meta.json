@@ -1,0 +1,17 @@
+{
+ "run_name": "test3",
+ "finished_at": "2026-12-04T03:21:41+0000",
+ "mapping_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+ "mapping_base_url": "http://127.0.0.1:8898",
+ "critique_model": "deepseek/deepseek-v4.1-flash:free",
+ "temperature": 0.2,
+ "controls_done": 3,
+ "controls_failed": [],
+ "mappings_total": 11,
+ "usage_total": {
+  "prompt_tokens": 14362,
+  "completion_tokens": 12149,
+  "total_tokens": 26511
+ },
+ "retries_logged": 7
+}
